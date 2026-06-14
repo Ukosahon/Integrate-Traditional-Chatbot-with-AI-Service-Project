@@ -5,6 +5,10 @@ from botbuilder.core import BotFrameworkAdapterSettings
 from bots.student_bot import StudentBot
 from config import PORT
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 SETTINGS = BotFrameworkAdapterSettings("", "")
 ADAPTER = BotFrameworkAdapter(SETTINGS)
 
